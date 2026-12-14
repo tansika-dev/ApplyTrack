@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Application | ApplyTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>ApplyTrack</h1>
+    <p>Keep track of your career opportunities.</p>
+
+    <h2>Add Job Application</h2>
+
+    <form id="applicationForm">
+
+        <input type="text" id="companyName"
+               placeholder="Company Name" required>
+
+        <br><br>
+
+        <input type="text" id="jobTitle"
+               placeholder="Job Title" required>
+
+        <br><br>
+
+        <input type="text" id="location"
+               placeholder="Job Location">
+
+        <br><br>
+
+        <select id="jobType" required>
+            <option value="">Select Job Type</option>
+            <option value="Full Time">Full Time</option>
+            <option value="Part Time">Part Time</option>
+            <option value="Internship">Internship</option>
+            <option value="Remote">Remote</option>
+        </select>
+
+        <br><br>
+
+        <label for="applicationDate">Application Date</label>
+        <br><br>
+
+        <input type="date" id="applicationDate" required>
+
+        <br><br>
+
+        <input type="url" id="applicationUrl"
+               placeholder="Application URL">
+
+        <br><br>
+
+        <input type="text" id="salary"
+               placeholder="Expected Salary">
+
+        <br><br>
+
+        <select id="status" required>
+            <option value="">Select Status</option>
+            <option value="APPLIED">Applied</option>
+            <option value="SHORTLISTED">Shortlisted</option>
+            <option value="INTERVIEW_SCHEDULED">Interview Scheduled</option>
+            <option value="ASSESSMENT">Assessment</option>
+            <option value="SELECTED">Selected</option>
+            <option value="REJECTED">Rejected</option>
+        </select>
+
+        <br><br>
+
+        <textarea id="notes"
+                  placeholder="Additional Notes"
+                  rows="4"></textarea>
+
+        <br><br>
+
+        <button type="submit">Save Application</button>
+
+        <br><br>
+
+        <button type="button"
+                onclick="location.href='dashboard.html'">
+            Back to Dashboard
+        </button>
+
+    </form>
+<script src="app.js"></script>
+</body>
+</html>
