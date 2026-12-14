@@ -70,3 +70,14 @@ ApplyTrack is a web-based job application tracking system developed using Java a
 Tansika Sitole
 
 GitHub: https://github.com/tansika-dev
+
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add Application
+![Add Application](screenshots/add-application.png)
